@@ -1,0 +1,8 @@
+{
+  "name": "cafe-lueur",
+  "private": true,
+  "scripts": {
+    "preview": "node preview.js",
+    "preview:open": "./preview.sh"
+  }
+}
